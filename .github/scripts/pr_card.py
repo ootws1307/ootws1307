@@ -55,9 +55,19 @@ if __name__ == "__main__":
     # With none set (local run) the logged-in gh account is used.
     names = ("PR_STATS_TOKEN", "PR_STATS_TOKEN_PERSONAL")
     tokens = [os.environ[n] for n in names if os.environ.get(n)] or [None]
-    prs = {}
-    for token in tokens:
-        prs.update(pull_requests(token))
+    prs, broken = {}, False
+    for name, token in zip([n for n in names if os.environ.get(n)] or ["gh login"], tokens):
+        try:
+            found = pull_requests(token)
+        except subprocess.CalledProcessError as error:
+            # GitHub's own message only; the token is never part of it.
+            print(f"{name}: {error.stderr.strip()}")
+            broken = True
+            continue
+        print(f"{name}: sees {len(found)} pull requests")
+        prs.update(found)
+    if broken:
+        sys.exit(1)
     merged = sum(1 for p in prs.values() if p["pull_request"].get("merged_at"))
     opened = sum(1 for p in prs.values() if p["state"] == "open")
     # A token without private access would silently shrink the numbers.
