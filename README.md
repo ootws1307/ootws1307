@@ -1,16 +1,41 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Oğuz Kağan Han, Computer Engineering at METU">
+</p>
 
-<!--
-**ootws1307/ootws1307** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://oguzkaganhan.com"><img src="https://img.shields.io/badge/oguzkaganhan.com-0b1020?style=for-the-badge&logo=safari&logoColor=22d3ee" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/oguzkaganhan"><img src="https://img.shields.io/badge/LinkedIn-0b1020?style=for-the-badge&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/ootws1307"><img src="https://img.shields.io/badge/@ootws1307-0b1020?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="assets/terminal.svg" width="85%" alt="Terminal: CENG student learning networking, DevSecOps, AI security and cryptography; into game development; exploring neuroscience and bioinformatics">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧬 About me
+
+I study **Computer Engineering at Middle East Technical University (METU)**. I like building small, useful things, and I'm most curious about the place where software meets biology: AI, genetics and the brain.
+
+- 🔐 Working through my own roadmaps in **networking, DevSecOps, AI security and cryptography**
+- 🎮 Into **game development**, mostly with Godot
+- 🧠 Reading into **neuroscience**, with **bioinformatics** as the long game
+- 🌍 Turkish, English, and *ein bisschen Deutsch*
+
+## 🛠️ Toolbox
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,py,cpp,dart,flutter,godot,nextjs,react,tailwind,postgres,docker,bun,git,linux,obsidian&perline=8" alt="TypeScript, Python, C++, Dart, Flutter, Godot, Next.js, React, Tailwind, PostgreSQL, Docker, Bun, Git, Linux, Obsidian">
+</p>
+
+## 🐍 My commits, being eaten
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ootws1307/ootws1307/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/ootws1307/ootws1307/output/snake.svg" width="100%" alt="Snake eating the contribution graph">
+  </picture>
+</p>
+
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="">
+</p>
