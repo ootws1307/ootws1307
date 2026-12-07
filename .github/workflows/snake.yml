@@ -14,12 +14,25 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
+      # Without the secrets the committed card is published as it is.
+      - name: Draw pull request card
+        env:
+          PR_STATS_TOKEN: ${{ secrets.PR_STATS_TOKEN }}
+          PR_STATS_TOKEN_PERSONAL: ${{ secrets.PR_STATS_TOKEN_PERSONAL }}
+        run: |
+          mkdir -p dist
+          if [ -n "$PR_STATS_TOKEN$PR_STATS_TOKEN_PERSONAL" ]; then
+            python3 .github/scripts/pr_card.py dist/pr-stats.svg
+          else
+            cp assets/pr-stats.svg dist/pr-stats.svg
+          fi
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

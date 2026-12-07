@@ -27,6 +27,12 @@ I study **Computer Engineering at Middle East Technical University (METU)**. I l
   <img src="https://skillicons.dev/icons?i=ts,py,cpp,dart,flutter,godot,nextjs,react,tailwind,postgres,docker,bun,git,linux,obsidian&perline=8" alt="TypeScript, Python, C++, Dart, Flutter, Godot, Next.js, React, Tailwind, PostgreSQL, Docker, Bun, Git, Linux, Obsidian">
 </p>
 
+## 🔀 Pull requests
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ootws1307/ootws1307/output/pr-stats.svg" width="100%" alt="My pull request statistics, including private repositories">
+</p>
+
 ## 🐍 My commits, being eaten
 
 <p align="center">
