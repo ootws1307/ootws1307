@@ -19,7 +19,7 @@ I study **Computer Engineering at Middle East Technical University (METU)**. I l
 - 🔐 Working through my own roadmaps in **networking, DevSecOps, AI security and cryptography**
 - 🎮 Into **game development**, mostly with Godot
 - 🧠 Reading into **neuroscience**, with **bioinformatics** as the long game
-- 🌍 Turkish, English, and *ein bisschen Deutsch*
+- 🌍 Türkçe, English, and *ein bisschen Deutsch*
 
 ## 🛠️ Toolbox
 
