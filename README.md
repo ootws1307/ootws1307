@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://oguzkaganhan.com"><img src="https://img.shields.io/badge/oguzkaganhan.com-0b1020?style=for-the-badge&logo=safari&logoColor=22d3ee" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/oguzkaganhan"><img src="https://img.shields.io/badge/LinkedIn-0b1020?style=for-the-badge&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/oguzkaganhan"><img src="https://img.shields.io/badge/LinkedIn-0b1020?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iIzBhNjZjMiIvPjxnIGZpbGw9IiNmZmYiPjxjaXJjbGUgY3g9IjYuNSIgY3k9IjYuNCIgcj0iMi4xIi8%2BPHBhdGggZD0iTTQuNyA5LjZoMy42VjIwSDQuN3pNMTAuNCA5LjZoMy40VjExYy42LTEgMS44LTEuNyAzLjQtMS43IDIuNyAwIDMuNCAxLjggMy40IDQuM1YyMEgxN3YtNS43MDBjMC0xLjMtLjEtMi41LTEuNi0yLjVzLTEuNCAxLjIwMC0xLjQgMi42MDBWMjBoLTMuNjAweiIvPjwvZz48L3N2Zz4%3D" alt="LinkedIn"></a>
   <a href="https://x.com/ootws1307"><img src="https://img.shields.io/badge/@ootws1307-0b1020?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
 </p>
 
