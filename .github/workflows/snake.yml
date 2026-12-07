@@ -23,13 +23,18 @@ jobs:
             dist/snake-dark.svg?palette=github-dark
       # Without the secrets the committed card is published as it is.
       - name: Draw pull request card
+        id: card
         env:
           PR_STATS_TOKEN: ${{ secrets.PR_STATS_TOKEN }}
           PR_STATS_TOKEN_PERSONAL: ${{ secrets.PR_STATS_TOKEN_PERSONAL }}
         run: |
           mkdir -p dist
           if [ -n "$PR_STATS_TOKEN$PR_STATS_TOKEN_PERSONAL" ]; then
-            python3 .github/scripts/pr_card.py dist/pr-stats.svg
+            if ! python3 .github/scripts/pr_card.py dist/pr-stats.svg; then
+              # Keep the last published card so the snake still updates.
+              curl -fsSo dist/pr-stats.svg https://raw.githubusercontent.com/${{ github.repository }}/output/pr-stats.svg || cp assets/pr-stats.svg dist/pr-stats.svg
+              echo "failed=true" >> "$GITHUB_OUTPUT"
+            fi
           else
             cp assets/pr-stats.svg dist/pr-stats.svg
           fi
@@ -39,3 +44,8 @@ jobs:
           build_dir: dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Report a broken token
+        if: steps.card.outputs.failed == 'true'
+        run: |
+          echo "::error::Pull request card could not be updated; check the PR_STATS_TOKEN secrets."
+          exit 1
